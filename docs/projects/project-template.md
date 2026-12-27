@@ -128,22 +128,24 @@ Paste the appropriate microcontroller line below the comment
 
 after the microcontroller line, copy and past the table template below as many times as needed for all ICs. Don't include passives like resistors!
 -->
-<!-- Replace this line with MCU line -->
+
 | Part | Part no. | Bus | Notes |
-|:--|:--|:--|:--|
+|:---|:---|:---|:---|
+<!-- Replace this line with MCU line -->
 | Part Type | [Part#](digikey url){:target="_blank"} | busses used | relavent description/specs |
 
-<!-- use and paste the template below, and label the connector in name, list the bus it connects to, and write down any notable info and functions of it -->
 
+<!-- use and paste the template below, and label the connector in name, list the bus it connects to, and write down any notable info and functions of it -->
 **Connections and Functions**
 | Name | Bus | Notable Info |
-|:--|:--|:--|
+|:---|:---|:---|
 | Pin Header | N/A | Jumper for function |
 
 
 **Recommended and Maximum Ratings:**
 <!-- detail the absolute maximums and recommended operational ratings for the hardware, such as min/max current draw, maximum allowable voltage, etc. -->
 | Name | Min | Nominal | Max |
+|:---|:---|:---|:---|
 | Header | 2.5v | 3.3v | 3.6v |
 
 **Diagrams:**
