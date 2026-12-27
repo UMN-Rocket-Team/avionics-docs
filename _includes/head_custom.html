@@ -6,8 +6,9 @@
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 {%- endif -%}
 
+{%- if page.viewer3d -%}
 <!-- Online 3D Viewer for .step / .stl / .glb files -->
-<script type="text/javascript" src="https://jsdelivr.net"></script>
+<script defer src="https://jsdelivr.net"></script>
 <script>
   window.addEventListener('load', () => {
     if (typeof OV !== 'undefined') {
@@ -15,3 +16,4 @@
     }
   });
 </script>
+{%- endif -%}
