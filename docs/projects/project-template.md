@@ -158,6 +158,7 @@ after the microcontroller line, copy and past the table template below as many t
 <br>
 
 **Board 3D View:**
+
 <!-- 
 HOW TO SET UP 3D VIEWER
 1. To export the 3D model, open the PcbDoc in Altium Designer, and click File → Export → PDF3D, change the Save As type to .obj, and use the following settings:
@@ -166,6 +167,7 @@ Every checkbox except "Selected Only", "Merge meshes", and "Exclude outside" sho
 3. Once uploaded, replace the file names in the code below.
 4. If not using this function, set the viewer3d field at the top of this file to false.
 -->
+
 {% include step-viewer.html file="/assets/models/model.obj" extra="model.mtl" %}
 
 <br>
@@ -188,17 +190,17 @@ If your board has a different amount of layers than the default 4, copy or delet
     <figcaption style="margin-bottom: 6px;">Layer 1 (Signal)</figcaption>
     <img src="{{ '/assets/images/photo1.png' | relative_url }}" alt="Layer 1" width="400">
   </figure>
-
+  <br>
   <figure>
     <figcaption style="margin-bottom: 6px;">Layer 2 (GND)</figcaption>
     <img src="{{ '/assets/images/photo2.png' | relative_url }}" alt="Layer 2" width="400">
   </figure>
-
+  <br>
   <figure>
     <figcaption style="margin-bottom: 6px;">Layer 3 (PWR)</figcaption>
     <img src="{{ '/assets/images/photo3.png' | relative_url }}" alt="Layer 3" width="400">
   </figure>
-
+  <br>
   <figure>
     <figcaption style="margin-bottom: 6px;">Layer 4 (Signal)</figcaption>
     <img src="{{ '/assets/images/photo4.png' | relative_url }}" alt="Layer 4" width="400">
