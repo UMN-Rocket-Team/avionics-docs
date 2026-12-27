@@ -136,7 +136,8 @@ after the microcontroller line, copy and past the table template below as many t
 
 
 <!-- use and paste the template below, and label the connector in name, list the bus it connects to, and write down any notable info and functions of it -->
-**Connections and Functions**
+**Connections and Functions:**
+
 | Name | Bus | Notable Info |
 |:---|:---|:---|
 | Pin Header | N/A | Jumper for function |
