@@ -107,7 +107,7 @@ Folder/
 │   └── Sub-subfolder/         # └─>
 ├── Subfolder/           # Subfolder description
 │   ├── Sub-subfolder/         # Sub-subfolder descriptions
-│   └─── Sub-subfolder/         # └─>
+│   └─── Sub-subfolder/        # └─>
 └── README.md
 ```
 
