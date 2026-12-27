@@ -5,15 +5,3 @@
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 {%- endif -%}
-
-{%- if page.viewer3d -%}
-<!-- Online 3D Viewer for .step / .stl / .glb files -->
-<script defer src="https://jsdelivr.net"></script>
-<script>
-  window.addEventListener('load', () => {
-    if (typeof OV !== 'undefined') {
-      OV.Init3DViewerElements();
-    }
-  });
-</script>
-{%- endif -%}
