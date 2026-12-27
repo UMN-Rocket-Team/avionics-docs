@@ -112,7 +112,7 @@ Folder/
 ```
 
 ## Hardware
-
+<br>
 **Board Revision:** vX.X
 
 **Layers:** 4 (Signal/GND/PWR/Signal)
@@ -155,7 +155,7 @@ after the microcontroller line, copy and past the table template below as many t
 <!-- to replace image, upload to /assets/images/ and in the img src update the file name in the path. To adjust size, change width field. -->
 <img src="{{ '/assets/images/diagram.png' | relative_url }}" alt="diagram" width="400">
 
-**Board 3D View**
+**Board 3D View:**
 <!-- 
 HOW TO SET UP 3D VIEWER
 1. To export the 3D model, open the PcbDoc in Altium Designer, and click File → Export → PDF3D, change the Save As type to .obj, and use the following settings:
@@ -167,7 +167,7 @@ Every checkbox except "Selected Only", "Merge meshes", and "Exclude outside" sho
 {% include step-viewer.html file="/assets/models/model.obj" extra="model.mtl" %}
 
 <!-- to replace image, upload to /assets/images and in the img src update the file name in the path. To adjust size, change width field. -->
-**Board 2D Layer**
+**Board 2D View:**
 <img src="{{ '/assets/images/2d.png' | relative_url }}" alt="2D view" width="400">
 <!--
 To replace image, upload to /assets/images and in the img src update the file name in the path. To adjust size, change width field. 
