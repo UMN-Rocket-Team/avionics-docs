@@ -45,6 +45,7 @@ Block diagram or written breakdown of how the avionics stack is organized for th
 **Layers:** 4 (Signal/GND/PWR/Signal)
 
 **Components:**
+
 <!-- 
 Paste the appropriate microcontroller line below the comment 
 
@@ -54,6 +55,7 @@ Paste the appropriate microcontroller line below the comment
 
 after the microcontroller line, copy and past the table template below as many times as needed for all ICs. Don't include passives like resistors!
 -->
+
 | Part | Part no. | Bus | Notes |
 |:--|:--|:--|:--|
 _replace this line with MCU line_
