@@ -154,7 +154,9 @@ after the microcontroller line, copy and past the table template below as many t
 <!-- add in images or mermaid diagrams of the high level architechture of the board, and optionally the power architechture. Label each in bolded headers--> 
 <!-- to replace image, upload to /assets/images/ and in the img src update the file name in the path. To adjust size, change width field. -->
 <img src="{{ '/assets/images/diagram.png' | relative_url }}" alt="diagram" width="400">
+
 <br>
+
 **Board 3D View:**
 <!-- 
 HOW TO SET UP 3D VIEWER
@@ -165,7 +167,9 @@ Every checkbox except "Selected Only", "Merge meshes", and "Exclude outside" sho
 4. If not using this function, set the viewer3d field at the top of this file to false.
 -->
 {% include step-viewer.html file="/assets/models/model.obj" extra="model.mtl" %}
+
 <br>
+
 <!-- to replace image, upload to /assets/images and in the img src update the file name in the path. To adjust size, change width field. -->
 **Board 2D View:**
 <img src="{{ '/assets/images/2d.png' | relative_url }}" alt="2D view" width="400">
@@ -175,6 +179,7 @@ Below is a dropdown with images for each board layer. Within each <figure> capsu
 If your board has a different amount of layers than the default 4, copy or delete each <figure></figure> capsule and update the figcaption and alt parameters accordingly.
 -->
 <br>
+
 <details>
   <summary><b>Click to view layers</b></summary>
   <br>
