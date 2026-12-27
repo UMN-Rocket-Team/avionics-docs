@@ -11,6 +11,16 @@ document.addEventListener('DOMContentLoaded', function () {
       edgeSettings: new OV.EdgeSettings(!/\.(glb|gltf)$/i.test(box.dataset.model), new OV.RGBColor(40, 40, 40), 1),
       onModelLoaded: function () {
         status.remove();
+        var v = viewer.GetViewer();
+        var sphere = v.GetBoundingSphere(function () { return true; });
+        var c = sphere.center;
+        v.SetCamera(new OV.Camera(
+          new OV.Coord3D(c.x, c.y, c.z + sphere.radius * 3),  // camera position
+          new OV.Coord3D(c.x, c.y, c.z),                      // look at center
+          new OV.Coord3D(0, 1, 0),                            // which way is up
+          45
+        ));
+        v.FitSphereToWindow(sphere, false);
         var home = viewer.GetViewer().GetCamera().Clone();
         var button = document.createElement('button');
         button.type = 'button';
