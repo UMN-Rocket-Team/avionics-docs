@@ -8,6 +8,7 @@ viewer3d: true
 permalink: /docs/projects/project_name
 ---
 
+
 <!--
   HOW TO USE THIS TEMPLATE
   1. Copy this file into docs/projects/ and rename it, e.g. docs/projects/name.md
@@ -80,15 +81,7 @@ _replace this line with MCU line_
 
 **Board 3D View**
 
-<div class="online_3d_viewer"
-     style="width: 100%; height: 450px;"
-     model="{{ '/assets/models/GYROv1.step' | relative_url }}">
-</div>
-<script>
-  window.addEventListener('load', () => {
-    OV.Init3DViewerElements();
-  });
-</script>
+{% include step-viewer.html file="/assets/models/GYROv1.wrl" %}
 
 
 **Board 2D Layer**
