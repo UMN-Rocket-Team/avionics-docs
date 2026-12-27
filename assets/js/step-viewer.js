@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var viewer = new OV.EmbeddedViewer(box, {
       backgroundColor: new OV.RGBAColor(245, 246, 250, 255),
       defaultColor: new OV.RGBColor(160, 170, 185),
-      edgeSettings: new OV.EdgeSettings(!/\.(glb|gltf)$/i.test(box.dataset.model), new OV.RGBColor(40, 40, 40), 1),
+      edgeSettings: new OV.EdgeSettings(!/\.(glb|gltf|obj)$/i.test(box.dataset.model), new OV.RGBColor(40, 40, 40), 1),
       onModelLoaded: function () {
         status.remove();
         var v = viewer.GetViewer();
