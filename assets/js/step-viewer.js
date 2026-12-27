@@ -46,15 +46,13 @@ document.addEventListener('DOMContentLoaded', function () {
         button.onclick = fit;
         box.appendChild(button);
       },
-      onModelLoadFailed: function () {
-        status.textContent = 'Could not load this model. Check the file path.';
-      }
     });
     var base = new URL(box.dataset.model, location.href);
     var extras = (box.dataset.extra || '').split(',')
       .map(function (name) { return name.trim(); })
       .filter(Boolean)
       .map(function (name) { return new URL(name, base).href; });
+    status.textContent = '';
     viewer.LoadModelFromUrlList([box.dataset.model].concat(extras));
   });
 });
