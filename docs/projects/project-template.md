@@ -131,7 +131,7 @@ after the microcontroller line, copy and past the table template below as many t
 
 | Part | Part no. | Bus | Notes |
 |:---|:---|:---|:---|
-<!-- Replace this line with MCU line -->
+| MCU | Part# | | REPLACE THIS LINE WITH MCU LINE ABOVE |
 | Part Type | [Part#](digikey url){:target="_blank"} | busses used | relavent description/specs |
 
 
