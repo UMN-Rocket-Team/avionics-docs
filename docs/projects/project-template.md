@@ -81,7 +81,7 @@ _replace this line with MCU line_
 
 **Board 3D View**
 
-{% include step-viewer.html file="/assets/models/GYROv1.wrl" %}
+{% include step-viewer.html file="/assets/models/GYROv1.obj" %}
 
 
 **Board 2D Layer**
