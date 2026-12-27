@@ -178,6 +178,7 @@ To replace image, upload to /assets/images and in the img src update the file na
 Below is a dropdown with images for each board layer. Within each <figure> capsule is the img src you changed earlier. 
 If your board has a different amount of layers than the default 4, copy or delete each <figure></figure> capsule and update the figcaption and alt parameters accordingly.
 -->
+
 <br>
 
 <details>
@@ -225,3 +226,5 @@ Ground testing, static fires, flight data, lessons learned, documented issues.
 - [ ] Link to schematics / PCB files
 - [ ] Link to firmware repo
 - [ ] Link to flight data / post-flight report
+
+<!-- To check status of webpage update, click Actions at top of Github. If there is yellow dots, it is queued, if all green, page is updated. -->
