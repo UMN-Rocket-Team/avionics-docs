@@ -12,21 +12,38 @@ document.addEventListener('DOMContentLoaded', function () {
       onModelLoaded: function () {
         status.remove();
         var v = viewer.GetViewer();
-        var sphere = v.GetBoundingSphere(function () { return true; });
-        var c = sphere.center;
-        v.SetCamera(new OV.Camera(
-          new OV.Coord3D(c.x, c.y, c.z + sphere.radius * 3),  // camera position
-          new OV.Coord3D(c.x, c.y, c.z),                      // look at center
-          new OV.Coord3D(0, 1, 0),                            // which way is up
-          45
-        ));
-        v.FitSphereToWindow(sphere, false);
-        var home = viewer.GetViewer().GetCamera().Clone();
+        var bounds = v.GetBoundingBox(function () { return true; });
+        var lo = bounds.min, hi = bounds.max;
+        var x = (lo.x + hi.x) / 2, y = (lo.y + hi.y) / 2, z = (lo.z + hi.z) / 2;
+
+        function fit() {
+          var aspect = box.clientWidth / box.clientHeight;
+          var t = Math.tan(Math.PI / 8); // half of the 45° view angle
+          var distance = 1.1 * Math.max(      // 1.1 leaves a small margin
+            (hi.y - lo.y) / 2 / t,
+            (hi.x - lo.x) / 2 / (t * aspect)
+          ) + (hi.z - lo.z) / 2;
+          v.SetCamera(new OV.Camera(
+            new OV.Coord3D(x, y, z + distance),
+            new OV.Coord3D(x, y, z),
+            new OV.Coord3D(0, 1, 0),
+            45
+          ));
+        }
+        fit();
+
+        var lastWidth = box.clientWidth;
+        window.addEventListener('resize', function () {
+          if (box.clientWidth !== lastWidth) {
+            lastWidth = box.clientWidth;
+            fit();
+          }
+        });
         var button = document.createElement('button');
         button.type = 'button';
         button.className = 'btn step-viewer-reset';
         button.textContent = 'Reset view';
-        button.onclick = function () { viewer.GetViewer().SetCamera(home.Clone()); };
+        button.onclick = fit;
         box.appendChild(button);
       },
       onModelLoadFailed: function () {
