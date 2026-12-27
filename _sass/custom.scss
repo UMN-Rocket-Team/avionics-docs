@@ -1,0 +1,15 @@
+.step-viewer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.step-viewer-status {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.75rem;
+  margin: 0;
+}
