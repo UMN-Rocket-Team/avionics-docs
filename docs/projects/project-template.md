@@ -4,6 +4,7 @@ title: Project Name
 parent: Projects
 nav_order: 1
 nav_exclude: false
+viewer3d: true
 permalink: /docs/projects/project_name
 ---
 
