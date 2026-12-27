@@ -145,6 +145,7 @@ after the microcontroller line, copy and past the table template below as many t
 
 **Recommended and Maximum Ratings:**
 <!-- detail the absolute maximums and recommended operational ratings for the hardware, such as min/max current draw, maximum allowable voltage, etc. -->
+
 | Name | Min | Nominal | Max |
 |:---|:---|:---|:---|
 | Header | 2.5v | 3.3v | 3.6v |
