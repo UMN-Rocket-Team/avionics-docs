@@ -9,7 +9,16 @@ document.addEventListener('DOMContentLoaded', function () {
       backgroundColor: new OV.RGBAColor(245, 246, 250, 255),
       defaultColor: new OV.RGBColor(160, 170, 185),
       edgeSettings: new OV.EdgeSettings(!/\.(glb|gltf)$/i.test(box.dataset.model), new OV.RGBColor(40, 40, 40), 1),
-      onModelLoaded: function () { status.remove(); },
+      onModelLoaded: function () {
+        status.remove();
+        var home = viewer.GetViewer().GetCamera().Clone();
+        var button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'btn step-viewer-reset';
+        button.textContent = 'Reset view';
+        button.onclick = function () { viewer.GetViewer().SetCamera(home.Clone()); };
+        box.appendChild(button);
+      },
       onModelLoadFailed: function () {
         status.textContent = 'Could not load this model. Check the file path.';
       }
