@@ -23,6 +23,11 @@ document.addEventListener('DOMContentLoaded', function () {
         status.textContent = 'Could not load this model. Check the file path.';
       }
     });
-    viewer.LoadModelFromUrlList([box.dataset.model]);
+    var base = new URL(box.dataset.model, location.href);
+    var extras = (box.dataset.extra || '').split(',')
+      .map(function (name) { return name.trim(); })
+      .filter(Boolean)
+      .map(function (name) { return new URL(name, base).href; });
+    viewer.LoadModelFromUrlList([box.dataset.model].concat(extras));
   });
 });
