@@ -76,13 +76,11 @@ _replace this line with MCU line_
 <img src="{{ '/assets/images/diagram.png' | relative_url }}" alt="diagram" width="400">
 
 **Board 3D View**
-<script type="text/javascript" src="https://jsdelivr.net"></script>
 
 <div class="online_3d_viewer"
      style="width: 100%; height: 450px;"
      model="{{ '/assets/models/GYROv1.step' | relative_url }}">
 </div>
-
 <script>
   window.addEventListener('load', () => {
     OV.Init3DViewerElements();
