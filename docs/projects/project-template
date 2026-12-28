@@ -13,7 +13,7 @@ permalink: /docs/projects/project_name
   HOW TO USE THIS TEMPLATE
   1. Copy this file into docs/projects/ and rename it, e.g. docs/projects/name.md
   2. Replace "Project Name" in the title above.
-  3. Remove `nav_exclude: true` so the page shows up in the sidebar and in the
+  3. Remove "nav_exclude: true" so the page shows up in the sidebar and in the
      auto-generated list on the Projects landing page.
   4. Set nav_order to control where it appears relative to other projects. i.e. if there are 4 currently published projects, nav_order = 5
   5. Update "project_name" in the permalink.
