@@ -12,7 +12,7 @@ permalink: /docs/projects/GYRO
 A standalone flight computer suite developed for the 2026 Midwest Competition.
 {: .fs-5 .fw-300 }
 
-<img src="{{ 'assets/images/GYRO/GYRO logo crop.png' | relative_url }}" alt="logo" width="400">
+<img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="logo" width="400">
 
 <br>
 
