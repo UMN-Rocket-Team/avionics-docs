@@ -116,7 +116,7 @@ It will ask for your credentials.
 
 Once logged in, click on your profile in the top right and click "Licenses".
 
-<img width="260" height="203" alt="Screenshot 2026-09-27 134500" src="https://github.com/user-attachments/assets/30ed88b1-99eb-4edc-affd-b8dea5ddadf8" />
+<img width="674" height="532" alt="image" src="https://github.com/user-attachments/assets/82ab02aa-c69d-481a-9b85-24721cc5cc55" />
 
 Under your licenses, you should see "Altium Designer Viewer" and "Altium Designer Professional". Click "Use License" for both.
 
