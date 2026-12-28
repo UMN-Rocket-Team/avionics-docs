@@ -6,13 +6,13 @@ nav_order: 1
 permalink: /docs/projects/GYRO
 ---
 
+<img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="logo" width="800">
+
 # Guiding Your Roll Objective
 {: .no_toc }
 
 A standalone flight computer suite developed for the 2026 Midwest Competition.
 {: .fs-5 .fw-300 }
-
-<img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="logo" width="400">
 
 <br>
 
