@@ -9,9 +9,9 @@ permalink: /docs/projects/BMS
 # UFC Battery Management System
 {: .no_toc }
 
-A custom battery management system board built for the team's Universal Flight Computer 3s2p battery.
+A custom battery management system board built for the team's Universal Flight Computer 3S2P battery.
 {: .fs-5 .fw-300 }
 
 ---
 
-This device's goal is to replace COTS battery managements systems and allow the team flexible applications, from protecting the batteries to providing live telemetry over CAN. This project was presented at the podium at IREC 2026, and made 2nd place in the presentation category. Developement continues to improve ease of charging, telemetry data, and cell balancing in this ongoing project. 
+This device's goal is to replace COTS battery managements systems and allow the team flexible applications, from protecting the batteries to providing live telemetry over CAN. This project was presented at the podium at IREC 2026, flown in Astreaus, and made 2nd place in the presentation category. Developement continues to improve ease of charging, telemetry data, and cell balancing in this ongoing project. 
