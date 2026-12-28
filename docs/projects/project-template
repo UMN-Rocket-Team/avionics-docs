@@ -140,7 +140,9 @@ Folder/
 Paste the appropriate microcontroller line below the comment 
 
 | MCU | [STM32H730VBT6](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32H730VBT6/13171210){:target="_blank"} | UART, I2C, SPI, CAN | 100 pin, 550MHz, 128KB Flash, 6 SPI / 5 I2C / 5 UART |
+
 | MCU | [STM32H723VGT6](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32H723VGT6/13171212){:target="_blank"} | UART, I2C, SPI, CAN | 100 pin, 550MHz, 1MB Flash, 6 SPI / 5 I2C / 6 UART |
+
 | MCU | [STM32G431KBT6](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32G431KBT6/10231564){:target="_blank"} | UART, I2C, SPI, CAN | 32 pin, 170MHz, 128KB Flash, 3 SPI / 3 I2C / 3 UART |
 
 after the microcontroller line, copy and past the table template below as many times as needed for all ICs. Don't include passives like resistors!
