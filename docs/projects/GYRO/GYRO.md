@@ -6,7 +6,7 @@ nav_order: 1
 permalink: /docs/projects/GYRO
 ---
 
-<img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="logo" width="800">
+<img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="logo" width="600">
 
 # Guiding Your Roll Objective
 {: .no_toc }
