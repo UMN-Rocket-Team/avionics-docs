@@ -122,9 +122,15 @@ Folder/
 
 **Board Revision:** vX.X
 
+**Model Year:** 20xx
+
 **Dimensions:** `0.00mm` x `0.00mm`
 
 **Layers:** 4 (Signal/GND/PWR/Signal)
+
+**JLC Stackup:** `xxxxxx`
+
+**Inner/Outer Copper Weight:** 1/1oz
 
 <br>
 
