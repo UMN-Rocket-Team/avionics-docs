@@ -223,7 +223,7 @@ If your board has a different amount of layers than the default 4, copy or delet
 <br>
 
 <details>
-  <summary><b>Click to view layers</b></summary>
+  <summary><b>View entire layer stackup</b></summary>
   <br>
   <figure>
     <figcaption style="margin-bottom: 6px;">Layer 1 (Signal)</figcaption>
