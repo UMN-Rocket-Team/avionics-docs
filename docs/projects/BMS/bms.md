@@ -3,7 +3,7 @@ layout: default
 title: Battery Management System
 parent: Projects
 nav_order: 2
-permalink: /docs/projects/BMS
+permalink: /docs/projects/bms
 ---
 
 # UFC Battery Management System
