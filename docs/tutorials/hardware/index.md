@@ -45,15 +45,19 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
     <div class="card-title">Universal Flight Computer (UFC)</div>
     <p>Our long-running main project — a full flight computer, spanning many design generations.</p>
   </a>
-  <a class="card" href="{{ '/docs/projects/' | relative_url }}">
-    <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
+  <a class="card" href="{{ '/docs/projects/' | relative_url }}"
+	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
+   	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
+    <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/BMS_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
     <div class="card-title">Battery Management System (BMS)</div>
     <p>Power monitoring and management hardware for flight systems.</p>
   </a>
-  <a class="card" href="{{ '/docs/projects/' | relative_url }}">
-    <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
+  <a class="card" href="{{ '/docs/projects/' | relative_url }}"
+	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
+   	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
+    <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/GYRO_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
     <div class="card-title">GYRO</div>
