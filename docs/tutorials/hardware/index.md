@@ -38,7 +38,7 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
 <div class="card-grid" markdown="0">
   <a class="card" href="{{ '/docs/projects/' | relative_url }}"
 	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
-   	onmouseleave="const v=this.querySelector('video'); if(v){ v.pause(); clearInterval(v._rev); v._rev=setInterval(()=>{ if(v.currentTime<=0.03){ v.currentTime=0; clearInterval(v._rev); } else { v.currentTime=Math.max(0, v.currentTime-0.033); } }, 33); }">
+   	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/UFC_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
