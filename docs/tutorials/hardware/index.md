@@ -35,8 +35,6 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
 **What are some past projects we have worked on?**
 * For many years this subteam was primarily focused on our main project, the Universal Flight Computer (UFC). In recent years we have also branched out into other projects such as payload control boards, standalone compact flight computers such as GYRO, and battery management systems.
 
-<!-- <img class="card-img" width="100%" alt="UFC3 5_Render" src="https://github.com/user-attachments/assets/2fe1fe56-710c-4612-b13f-19bdb00a151a" /> -->
-
 <div class="card-grid" markdown="0">
   <a class="card" href="{{ '/docs/projects/' | relative_url }}">
     <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
@@ -46,12 +44,16 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
     <p>Our long-running main project — a full flight computer, spanning many design generations.</p>
   </a>
   <a class="card" href="{{ '/docs/projects/' | relative_url }}">
-    <img class="card-img" width="100%" alt="Firefly" src="https://github.com/user-attachments/assets/971eabf7-cfb0-4d47-ac59-3d5d4df74588" />
+    <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
+    <source src="{{ 'assets/videos/BMS_Web_Model.mp4' | relative_url }}" type="video/mp4">
+  	</video>
     <div class="card-title">Battery Management System (BMS)</div>
     <p>Power monitoring and management hardware for flight systems.</p>
   </a>
   <a class="card" href="{{ '/docs/projects/' | relative_url }}">
-    <img class="card-img" width="100%" alt="Firefly (1)" src="https://github.com/user-attachments/assets/65bf04aa-3258-4d6e-9621-012076cae42a" />
+    <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
+    <source src="{{ 'assets/videos/GYRO_Web_Model.mp4' | relative_url }}" type="video/mp4">
+  	</video>
     <div class="card-title">GYRO</div>
     <p>A standalone, compact flight computer for roll control.</p>
   </a>
