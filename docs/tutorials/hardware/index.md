@@ -35,9 +35,13 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
 **What are some past projects we have worked on?**
 * For many years this subteam was primarily focused on our main project, the Universal Flight Computer (UFC). In recent years we have also branched out into other projects such as payload control boards, standalone compact flight computers such as GYRO, and battery management systems.
 
+<!-- <img class="card-img" width="100%" alt="UFC3 5_Render" src="https://github.com/user-attachments/assets/2fe1fe56-710c-4612-b13f-19bdb00a151a" /> -->
+
 <div class="card-grid" markdown="0">
   <a class="card" href="{{ '/docs/projects/' | relative_url }}">
-    <img class="card-img" width="100%" alt="UFC3 5_Render" src="https://github.com/user-attachments/assets/2fe1fe56-710c-4612-b13f-19bdb00a151a" />
+    <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
+    <source src="{{ 'assets/videos/UFC_Web_Model.mp4' | relative_url }}" type="video/mp4">
+  	</video>
     <div class="card-title">Universal Flight Computer (UFC)</div>
     <p>Our long-running main project — a full flight computer, spanning many design generations.</p>
   </a>
