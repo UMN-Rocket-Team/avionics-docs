@@ -60,7 +60,7 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/GYRO_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
-    <div class="card-title">GYRO</div>
+    <div class="card-title"><img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="GYRO" width="120"></div>
     <p>A standalone, compact flight computer for roll control.</p>
   </a>
 </div>
