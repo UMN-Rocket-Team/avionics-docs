@@ -28,7 +28,7 @@ Click into a project below for full details.
     <div class="card-title">Universal Flight Computer (UFC)</div>
     <p>Our long-running main project — a full flight computer, spanning many design generations.</p>
   </a>
-  <a class="card" href="{{ '/docs/projects/bms/' | relative_url }}"
+  <a class="card" href="{{ '/docs/projects/bms' | relative_url }}"
 	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
    	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
@@ -37,7 +37,7 @@ Click into a project below for full details.
     <div class="card-title">Battery Management System (BMS)</div>
     <p>Power monitoring and management hardware for flight systems.</p>
   </a>
-  <a class="card" href="{{ '/docs/projects/GYRO/' | relative_url }}"
+  <a class="card" href="{{ '/docs/projects/GYRO' | relative_url }}"
 	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
    	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
