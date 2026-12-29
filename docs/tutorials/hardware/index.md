@@ -36,9 +36,9 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
 * For many years this subteam was primarily focused on our main project, the Universal Flight Computer (UFC). In recent years we have also branched out into other projects such as payload control boards, standalone compact flight computers such as GYRO, and battery management systems.
 
 <div class="card-grid" markdown="0">
-  <a class="card" href="{{ '/docs/projects/' | relative_url }}">
+  <a class="card" href="{{ '/docs/projects/' | relative_url }}"
 	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
-   	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }"
+   	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/UFC_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
