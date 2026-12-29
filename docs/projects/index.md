@@ -43,7 +43,7 @@ Click into a project below for full details.
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/GYRO_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
-    <div class="card-title"><img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="GYRO" width="100"></div>
+    <div class="card-title"><img src="{{ 'assets/images/GYRO/GYRO_Website_Logo.png' | relative_url }}" alt="GYRO" width="120"></div>
     <p>A standalone, compact flight computer for roll control.</p>
   </a>
 </div>
