@@ -53,7 +53,7 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
   <a class="card" href="{{ '/docs/projects/' | relative_url }}">
     <img class="card-img" width="100%" alt="Firefly (1)" src="https://github.com/user-attachments/assets/65bf04aa-3258-4d6e-9621-012076cae42a" />
     <div class="card-title">GYRO</div>
-    <p>A standalone, compact flight computer.</p>
+    <p>A standalone, compact flight computer for roll control.</p>
   </a>
 </div>
 
