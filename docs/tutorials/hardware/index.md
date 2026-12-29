@@ -123,7 +123,7 @@ If you’re new, go to the [Important Resources]({{ '/docs/tutorials/hardware/do
 
 <script>
   document.addEventListener("DOMContentLoaded", function () {
-    const cards = document.querySelectorAll(".hover-card");
+    const cards = document.querySelectorAll(".card-grid");
 
     cards.forEach((card) => {
       const video = card.querySelector("video");
