@@ -37,7 +37,7 @@ Welcome to The Ultimate Hardware Guide! If you’re new here, welcome to the har
 
 <div class="card-grid" markdown="0">
   <a class="card" href="{{ '/docs/projects/' | relative_url }}">
-    <video class="card-img" autoplay loop muted playsinline style="width: 100%; display: block;">
+    <video class="card-img" loop muted playsinline preload="metadata" style="width: 100%; display: block;">
     <source src="{{ 'assets/videos/UFC_Web_Model.mp4' | relative_url }}" type="video/mp4">
   	</video>
     <div class="card-title">Universal Flight Computer (UFC)</div>
@@ -120,3 +120,26 @@ If you’re new, go to the [Important Resources]({{ '/docs/tutorials/hardware/do
   .card p { color: #b3b3b3; }
 }
 </style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const cards = document.querySelectorAll(".hover-card");
+
+    cards.forEach((card) => {
+      const video = card.querySelector("video");
+      if (!video) return;
+
+      card.addEventListener("mouseenter", () => {
+        video.play().catch(() => {
+          // Prevents console errors if the user moves the mouse away before playback starts
+        });
+      });
+
+      card.addEventListener("mouseleave", () => {
+        video.pause();
+        // Optional: uncomment the line below if you want the video to rewind to the start on mouse-out
+        // video.currentTime = 0;
+      });
+    });
+  });
+</script>
