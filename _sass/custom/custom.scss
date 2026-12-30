@@ -1,3 +1,4 @@
+//Step viewer
 .step-viewer {
   position: relative;
   width: 100%;
@@ -22,6 +23,7 @@
 
 .step-viewer { aspect-ratio: 3 / 2; }
 
+//Timeline
 .tl-track {
   display: flex;
   overflow-x: auto;
@@ -139,6 +141,16 @@
 
 @media (prefers-reduced-motion: reduce) {
   .tl-year::after { transition: none; }
+}
+
+.tl .tl-summary > div {
+  display: flex;
+  flex-direction: column;
+
+  .tl-more {
+    margin-top: auto;        // push button to the bottom
+    align-self: flex-start;  // keep it button-sized
+  }
 }
 
 .tl .tl-summary {
