@@ -73,7 +73,7 @@
   flex-wrap: wrap;
   gap: 1.5rem;
 
-  > img { flex: 1 1 14rem; min-width: 0; align-self: flex-start; }
+  > img, > video { flex: 1 1 14rem; min-width: 0; align-self: flex-start; }
   > div { flex: 1 1 16rem; }
   h3 { margin-top: 0; }
 }
@@ -94,3 +94,5 @@
 
   h4 { margin-top: 0.5rem; }
 }
+
+.tl-card img, .tl-card video { width: 100%; }
