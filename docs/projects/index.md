@@ -19,7 +19,7 @@ for that build.
 Click into a project below for full details.
 
 <div class="card-grid" markdown="0">
-  <a class="card" href="{{ '/docs/projects/' | relative_url }}"
+  <a class="card" href="{{ '/docs/projects/ufc' | relative_url }}"
 	onmouseenter="const v = this.querySelector('video'); if(v){ v.muted = true; v.play(); }" 
    	onmouseleave="const v = this.querySelector('video'); if(v){ v.pause(); }">
     <video class="card-img" loop muted playsinline preload="auto" style="width: 100%; display: block;">
