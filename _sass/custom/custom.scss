@@ -140,3 +140,14 @@
 @media (prefers-reduced-motion: reduce) {
   .tl-year::after { transition: none; }
 }
+
+.tl .tl-summary {
+  > img,
+  > video {
+    flex: 0 0 100%;
+    max-width: 24rem;      // size of the media
+    aspect-ratio: 1 / 1;   // shape of the box
+    object-fit: contain;   // fit without cropping, "cover" will crop image
+    align-self: flex-start;
+  }
+}
