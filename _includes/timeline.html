@@ -1,27 +1,27 @@
+{% assign entries = site.data.timelines[include.project] %}
 <div class="tl">
 <div class="tl-track">
-{% for item in site.data.timeline %}
-<button type="button" class="tl-year" aria-controls="tl-{{ forloop.index }}" aria-expanded="false">{{ item.year }}</button>
+{% for item in entries %}
+<button type="button" class="tl-year" aria-controls="tl-{{ include.project }}-{{ forloop.index }}" aria-expanded="false">{{ item.year }}</button>
 {% endfor %}
 </div>
-{% for item in site.data.timeline %}
-<div class="tl-panel" id="tl-{{ forloop.index }}">
+{% for item in entries %}
+<div class="tl-panel" id="tl-{{ include.project }}-{{ forloop.index }}">
 <div class="tl-summary">
-{% if item.image %}<img src="{{ item.image | relative_url }}" alt="{{ item.alt | default: item.title | escape }}">{% endif %}
+{% include timeline-media.html image=item.image video=item.video alt=item.alt name=item.title %}
 <div>
 <h3>{{ item.year }}: {{ item.title }}</h3>
 {{ item.description | markdownify }}
-{% if item.components %}<button type="button" class="btn btn-primary tl-more" aria-controls="tl-cards-{{ forloop.index }}" aria-expanded="false">Show key components</button>{% endif %}
+{% if item.components %}<button type="button" class="btn btn-primary tl-more" aria-controls="tl-{{ include.project }}-cards-{{ forloop.index }}" aria-expanded="false">Show key components</button>{% endif %}
 </div>
 </div>
 {% if item.components %}
-<div class="tl-cards" id="tl-cards-{{ forloop.index }}">
+<div class="tl-cards" id="tl-{{ include.project }}-cards-{{ forloop.index }}">
 {% for part in item.components %}
 <div class="tl-card">
-{% if part.image %}<img src="{{ part.image | relative_url }}" alt="{{ part.name | escape }}">{% endif %}
-<h4>{{ part.name }}</h4>
+{% include timeline-media.html image=part.image video=part.video alt=part.alt name=part.name %}
+<h4>{% if part.link %}<a class="tl-card-link" href="{{ part.link | relative_url }}">{{ part.name }}</a>{% else %}{{ part.name }}{% endif %}</h4>
 {{ part.description | markdownify }}
-{% if part.link %}<a href="{{ part.link | relative_url }}">Read about {{ part.name }}</a>{% endif %}
 </div>
 {% endfor %}
 </div>
@@ -31,9 +31,15 @@
 </div>
 <script>
 (function () {
-  var root = document.querySelector('.tl');
+  var root = document.currentScript.previousElementSibling;
   var years = root.querySelectorAll('.tl-year');
   var panels = root.querySelectorAll('.tl-panel');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function syncVideos() {
+    root.querySelectorAll('video').forEach(function (v) {
+      if (still || v.closest('[hidden]')) { v.pause(); } else { v.play().catch(function () {}); }
+    });
+  }
   function toggleYear(button) {
     var open = button.getAttribute('aria-expanded') !== 'true';
     years.forEach(function (b, i) {
@@ -41,6 +47,7 @@
       b.setAttribute('aria-expanded', on);
       panels[i].hidden = !on;
     });
+    syncVideos();
   }
   years.forEach(function (b) {
     b.addEventListener('click', function () { toggleYear(b); });
@@ -53,6 +60,7 @@
       cards.hidden = !open;
       b.setAttribute('aria-expanded', open);
       b.textContent = open ? 'Hide key components' : 'Show key components';
+      syncVideos();
     });
   });
   panels.forEach(function (p) { p.hidden = true; });
