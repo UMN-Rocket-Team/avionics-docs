@@ -13,7 +13,7 @@
 <div>
 <h3>{{ item.title }}</h3>
 {{ item.description | markdownify }}
-{% if item.components %}<button type="button" class="btn btn-primary tl-more" aria-controls="tl-{{ include.project }}-cards-{{ forloop.index }}" aria-expanded="false">Show key components</button>{% endif %}
+{% if item.components %}<button type="button" class="btn btn-primary tl-more" aria-controls="tl-{{ include.project }}-cards-{{ forloop.index }}" aria-expanded="false">Show cards</button>{% endif %}
 </div>
 </div>
 {% if item.components %}
@@ -63,7 +63,7 @@
       var open = cards.hidden;
       cards.hidden = !open;
       b.setAttribute('aria-expanded', open);
-      b.textContent = open ? 'Hide key components' : 'Show key components';
+      b.textContent = open ? 'Hide cards' : 'Show cards';
       syncVideos();
     });
   });
