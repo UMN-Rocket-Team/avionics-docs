@@ -30,6 +30,31 @@
 #   - Square media fits the component cards best.
 # =====================================================================
 
+- year: 2020
+  title: UFC
+  video: assets/videos/UFC_Web_Model.mp4
+  description: Enter description here.
+
+- year: 2021
+  title: UFC 5-Card
+  video: assets/videos/UFC_Web_Model.mp4
+  description: Enter description here.
+
+- year: 2022
+  title: UFC
+  video: assets/videos/UFC_Web_Model.mp4
+  description: Enter description here.
+
+- year: 2023
+  title: UFC
+  video: assets/videos/UFC_Web_Model.mp4
+  description: Enter description here.
+
+- year: 2024
+  title: UFC
+  video: assets/videos/UFC_Web_Model.mp4
+  description: Enter description here.
+
 - year: 2025
   title: UFC 3
   image: assets/images/ufc/UFC3_placeholder.png
