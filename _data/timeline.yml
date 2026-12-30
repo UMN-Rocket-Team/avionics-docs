@@ -30,3 +30,21 @@
   components:
     - name: Sensors
       description: Short description of this part.
+
+- year: 2027
+  title: Current revision
+  image: /assets/images/2026.jpg
+  alt: The 2026 revision
+  description: What changed from 2025.
+  components:
+    - name: Sensors
+      description: Short description of this part.
+
+- year: 2028
+  title: Current revision
+  image: /assets/images/2026.jpg
+  alt: The 2026 revision
+  description: What changed from 2025.
+  components:
+    - name: Sensors
+      description: Short description of this part.
