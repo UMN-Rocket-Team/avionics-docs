@@ -96,3 +96,20 @@
 }
 
 .tl-card img, .tl-card video { width: 100%; }
+
+.tl-card {
+  position: relative;
+
+  p a { position: relative; z-index: 1; }
+}
+
+.tl-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.tl-card:has(.tl-card-link):hover,
+.tl-card:focus-within {
+  border-color: $link-color;
+}
