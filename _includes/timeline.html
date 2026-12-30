@@ -1,10 +1,14 @@
 {% assign entries = site.data.timelines[include.project] %}
 {% unless entries %}<p><strong>Timeline data not found.</strong> project="{{ include.project }}" needs a matching file at _data/timelines/{{ include.project }}.yml</p>{% endunless %}
 <div class="tl">
-<div class="tl-track">
+<div class="tl-nav">
+<button type="button" class="tl-arrow tl-prev" aria-label="Earlier years" hidden>&lt;</button>
+<div class="tl-track" style="--tl-per-page: {{ include.per_page | default: 5 }}">
 {% for item in entries %}
 <button type="button" class="tl-year" aria-controls="tl-{{ include.project }}-{{ forloop.index }}" aria-expanded="false">{{ item.year }}</button>
 {% endfor %}
+</div>
+<button type="button" class="tl-arrow tl-next" aria-label="Later years" hidden>&gt;</button>
 </div>
 {% for item in entries %}
 <div class="tl-panel" id="tl-{{ include.project }}-{{ forloop.index }}">
@@ -74,5 +78,24 @@
   });
   panels.forEach(function (p) { p.hidden = true; });
   if (years.length) { toggleYear(years[years.length - 1]); }
+  var track = root.querySelector('.tl-track');
+  var prev = root.querySelector('.tl-prev');
+  var next = root.querySelector('.tl-next');
+  function updateArrows() {
+    var max = track.scrollWidth - track.clientWidth;
+    prev.hidden = next.hidden = max <= 1;
+    prev.disabled = track.scrollLeft <= 1;
+    next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 1;
+  }
+  function slide(direction) {
+    track.scrollBy({ left: direction * track.clientWidth, behavior: still ? 'auto' : 'smooth' });
+  }
+  prev.addEventListener('click', function () { slide(-1); });
+  next.addEventListener('click', function () { slide(1); });
+  track.addEventListener('scroll', updateArrows);
+  window.addEventListener('resize', updateArrows);
+  updateArrows();
+  track.scrollLeft = track.scrollWidth;
+  updateArrows();
 })();
 </script>
