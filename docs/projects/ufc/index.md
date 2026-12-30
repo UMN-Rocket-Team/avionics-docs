@@ -19,4 +19,4 @@ One or two sentence summary of the project — what it is and what rocket/launch
 {:toc}
 </details>
 
-{% include timeline.html project="ufc" %}
+{% include timeline.html project="ufc" per_page=4 %}
