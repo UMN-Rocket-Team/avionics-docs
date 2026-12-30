@@ -1,4 +1,5 @@
 {% assign entries = site.data.timelines[include.project] %}
+{% unless entries %}<p><strong>Timeline data not found.</strong> project="{{ include.project }}" needs a matching file at _data/timelines/{{ include.project }}.yml</p>{% endunless %}
 <div class="tl">
 <div class="tl-track">
 {% for item in entries %}
