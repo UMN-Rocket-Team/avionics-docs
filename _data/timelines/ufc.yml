@@ -1,34 +1,64 @@
-# One block per year, oldest first. Images go in assets/images/.
-- year: 2024
-  title: First prototype
-  image: /assets/images/2024.jpg
-  alt: The 2024 prototype
-  description: >
-    Replace with what this revision was and what you learned. **Markdown works.**
-  components:
-    - name: Frame
-      image: /assets/images/2024-frame.jpg
-      description: Short description of this part.
-      link: /docs/frame/
-    - name: Electronics
-      description: Image and link are optional.
+# =====================================================================
+# PROJECT TIMELINE TEMPLATE
+# =====================================================================
+# HOW TO ADD A NEW PROJECT
+#   1. Copy this file within _data/timelines/ and rename it, for example
+#      _data/timelines/flight-computer.yml
+#   2. Replace the example values below.
+#   3. On the project's page, add this line with no indentation,
+#      using the file name without ".yml":
+#        {% include timeline.html project="flight-computer" %}
+#
+# HOW TO ADD A NEW YEAR
+#   Copy a whole block, from "- year:" down to the next "- year:", and
+#   paste it at the BOTTOM. Keep years oldest first: they display in file
+#   order, and the last one opens by default.
+#
+# YAML RULES
+#   - Indent with spaces, never tabs, and keep the alignment shown here.
+#   - Put quotes around text containing a colon followed by a space,
+#     or starting with a symbol:  title: "Version 2: new frame"
+#   - Lines starting with # are comments and are ignored.
+#
+# IMAGES AND VIDEOS
+#   - Paths start with "/" from the top of the repo. Capitals matter.
+#   - Use image, video, both, or neither. Delete lines you don't use.
+#   - With both, the video plays and the image is its still frame.
+#   - Videos loop silently with no controls. Short H.264 .mp4 works best.
+#   - Square media fits the component cards best.
+# =====================================================================
 
-- year: 2025
-  title: Second revision
-  image: /assets/images/2025.jpg
-  alt: The 2025 revision
-  description: What changed from 2024.
+- year: 2025                  # Required. Label on the timeline.
+  title: First prototype      # Required. Heading for this year.
+
+  # Optional. Delete either line, or both.
+  image: /assets/images/project-2025.jpg
+  video: /assets/videos/project-2025.mp4
+
+  # Optional. Describes the image or video for screen readers.
+  alt: Assembled first prototype on a test stand
+
+  # Optional. ">" lets you wrap text over several lines. A blank line
+  # starts a new paragraph. Markdown works.
+  description: >
+    What this revision was, what it achieved,
+    and what you would change.
+
+  # Optional. Delete this whole section to hide the button.
   components:
-    - name: Drivetrain
-      description: Short description of this part.
+    - name: Flight computer   # Required. Card title.
+      description: One or two sentences about this part.
+      image: /assets/images/flight-computer.jpg
+      # video: /assets/videos/flight-computer.mp4
+      alt: Stack of circuit boards
+      # Makes the whole card clickable. Use a page's path or permalink,
+      # or a full https:// address.
+      link: /docs/flight-computer/
+
+    - name: Frame             # A card with only text is fine.
+      description: No media or link on this one.
 
 - year: 2026
-  title: Current revision
-  video: /assets/videos/2026.mp4
-  link: /docs/projects/thing
-  image: /assets/images/2026.jpg
-  alt: The 2026 revision
-  description: What changed from 2025.
-  components:
-    - name: Sensors
-      description: Short description of this part.
+  title: "Version 2: lighter frame"
+  image: /assets/images/project-2026.jpg
+  description: What changed since last year.
