@@ -180,3 +180,26 @@
   &:disabled { opacity: 0.35; cursor: default; }
   &[hidden] { display: none; }
 }
+
+//Timeline button config
+.tl .tl-summary > div {
+  display: flex;
+  flex-direction: column;
+
+  .tl-more {
+    margin-top: auto;        // push button to the bottom
+    align-self: flex-end;  // keep it button-sized
+  }
+}
+
+.tl .tl-summary {
+  > img,
+  > video {
+    flex: 0 0 100%;
+    max-width: 24rem;      // size of the media
+    aspect-ratio: 1 / 1;   // shape of the box
+    object-fit: contain;   // fit without cropping, "cover" will crop image
+    align-self: flex-start;
+  }
+}
+
