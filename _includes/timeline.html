@@ -1,0 +1,61 @@
+<div class="tl">
+<div class="tl-track">
+{% for item in site.data.timeline %}
+<button type="button" class="tl-year" aria-controls="tl-{{ forloop.index }}" aria-expanded="false">{{ item.year }}</button>
+{% endfor %}
+</div>
+{% for item in site.data.timeline %}
+<div class="tl-panel" id="tl-{{ forloop.index }}">
+<div class="tl-summary">
+{% if item.image %}<img src="{{ item.image | relative_url }}" alt="{{ item.alt | default: item.title | escape }}">{% endif %}
+<div>
+<h3>{{ item.year }}: {{ item.title }}</h3>
+{{ item.description | markdownify }}
+{% if item.components %}<button type="button" class="btn btn-primary tl-more" aria-controls="tl-cards-{{ forloop.index }}" aria-expanded="false">Show key components</button>{% endif %}
+</div>
+</div>
+{% if item.components %}
+<div class="tl-cards" id="tl-cards-{{ forloop.index }}">
+{% for part in item.components %}
+<div class="tl-card">
+{% if part.image %}<img src="{{ part.image | relative_url }}" alt="{{ part.name | escape }}">{% endif %}
+<h4>{{ part.name }}</h4>
+{{ part.description | markdownify }}
+{% if part.link %}<a href="{{ part.link | relative_url }}">Read about {{ part.name }}</a>{% endif %}
+</div>
+{% endfor %}
+</div>
+{% endif %}
+</div>
+{% endfor %}
+</div>
+<script>
+(function () {
+  var root = document.querySelector('.tl');
+  var years = root.querySelectorAll('.tl-year');
+  var panels = root.querySelectorAll('.tl-panel');
+  function toggleYear(button) {
+    var open = button.getAttribute('aria-expanded') !== 'true';
+    years.forEach(function (b, i) {
+      var on = open && b === button;
+      b.setAttribute('aria-expanded', on);
+      panels[i].hidden = !on;
+    });
+  }
+  years.forEach(function (b) {
+    b.addEventListener('click', function () { toggleYear(b); });
+  });
+  root.querySelectorAll('.tl-more').forEach(function (b) {
+    var cards = document.getElementById(b.getAttribute('aria-controls'));
+    cards.hidden = true;
+    b.addEventListener('click', function () {
+      var open = cards.hidden;
+      cards.hidden = !open;
+      b.setAttribute('aria-expanded', open);
+      b.textContent = open ? 'Hide key components' : 'Show key components';
+    });
+  });
+  panels.forEach(function (p) { p.hidden = true; });
+  if (years.length) { toggleYear(years[years.length - 1]); }
+})();
+</script>
