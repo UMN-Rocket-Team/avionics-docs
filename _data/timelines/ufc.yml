@@ -30,37 +30,63 @@
 #   - Square media fits the component cards best.
 # =====================================================================
 
-- year: 2025                  # Required. Label on the timeline.
-  title: First prototype      # Required. Shown as written; add the year here if wanted.
-
-  # Optional. Delete either line, or both.
-  image: /assets/images/project-2025.jpg
-  video: /assets/videos/project-2025.mp4
-
-  # Optional. Describes the image or video for screen readers.
-  alt: Assembled first prototype on a test stand
-
-  # Optional. ">" lets you wrap text over several lines. A blank line
-  # starts a new paragraph. Markdown works.
+- year: 2025
+  title: UFC 3
+  image: assets/images/ufc/UFC3_placeholder.png
+  alt: Assembled computer stack image
   description: >
-    What this revision was, what it achieved,
-    and what you would change.
-
-  # Optional. Delete this whole section to hide the button.
+    8 Card revision for IREC 2025
+    
   components:
-    - name: Flight computer   # Required. Card title.
-      description: One or two sentences about this part.
-      image: /assets/images/flight-computer.jpg
-      # video: /assets/videos/flight-computer.mp4
-      alt: Stack of circuit boards
-      # Makes the whole card clickable. Use a page's path or permalink,
-      # or a full https:// address.
-      link: /docs/flight-computer/
+    - name: Primary Card v1.0
+      description: Main sensor data collection card
+      image: assets/images/ufc/primary_placeholder.png
+      alt: PCB
+      link: /docs/projects/
 
-    - name: Frame             # A card with only text is fine.
-      description: No media or link on this one.
+   - name: Power Card v1.0
+      description: Power distribution system for UFC3
+      image: assets/images/ufc/power_placeholder.png
+      alt: PCB
+      link: /docs/projects/
 
-- year: 2026
-  title: "Version 2: lighter frame"
-  image: /assets/images/project-2026.jpg
-  description: What changed since last year.
+# =====================================================================
+
+  - year: 2026
+    title: UFC 3.5
+    image: assets/images/ufc/UFC3.5_Render.png
+    alt: Assembled computer stack image
+    description: >
+      4 Card revision for IREC 2026
+    
+  components:
+    - name: Primary Card v2.0
+      description: Main sensor data collection card
+      image: assets/images/ufc/primary_placeholder.png
+      alt: PCB
+      link: /docs/projects/
+
+    - name: Power Card v1.0
+      description: Power distribution system for UFC3
+      image: assets/images/ufc/power_placeholder.png
+      alt: PCB
+      link: /docs/projects/
+      
+    - name: Battery Management System
+      description: Battery stack manager, charging, protection, and distriibution
+      video: assets/videos/BMS_Web_Model.mp4
+      alt: PCB
+      link: /docs/projects/bms
+
+    - name: Backplane
+      description: PCIe CAN/power bus network card
+      image: assets/images/ufc/backplane_placeholder.png
+      alt: PCB
+      link: /docs/projects/
+
+# =====================================================================
+  
+  - year: 2027
+    title: UFC 5-Card
+    video: assets/videos/UFC_Web_Model.mp4
+    description: Enter description here.
