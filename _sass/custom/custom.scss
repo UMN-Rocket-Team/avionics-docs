@@ -143,23 +143,40 @@
   .tl-year::after { transition: none; }
 }
 
-.tl .tl-summary > div {
+.tl-nav {
   display: flex;
-  flex-direction: column;
-
-  .tl-more {
-    margin-top: auto;        // push button to the bottom
-    align-self: flex-end;  // keep it button-sized
-  }
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
 }
 
-.tl .tl-summary {
-  > img,
-  > video {
-    flex: 0 0 100%;
-    max-width: 24rem;      // size of the media
-    aspect-ratio: 1 / 1;   // shape of the box
-    object-fit: contain;   // fit without cropping, "cover" will crop image
-    align-self: flex-start;
-  }
+.tl .tl-track {
+  flex: 1;
+  min-width: 0;
+  margin-bottom: 0;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar { display: none; }
+}
+
+.tl .tl-year {
+  flex: 1 0 calc(100% / var(--tl-per-page));
+  min-width: 4.5rem;
+  scroll-snap-align: start;
+}
+
+.tl-arrow {
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid $border-color;
+  border-radius: 50%;
+  background: $body-background-color;
+  color: $link-color;
+  font: inherit;
+  cursor: pointer;
+
+  &:disabled { opacity: 0.35; cursor: default; }
+  &[hidden] { display: none; }
 }
