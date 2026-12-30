@@ -1,0 +1,32 @@
+# One block per year, oldest first. Images go in assets/images/.
+- year: 2024
+  title: First prototype
+  image: /assets/images/2024.jpg
+  alt: The 2024 prototype
+  description: >
+    Replace with what this revision was and what you learned. **Markdown works.**
+  components:
+    - name: Frame
+      image: /assets/images/2024-frame.jpg
+      description: Short description of this part.
+      link: /docs/frame/
+    - name: Electronics
+      description: Image and link are optional.
+
+- year: 2025
+  title: Second revision
+  image: /assets/images/2025.jpg
+  alt: The 2025 revision
+  description: What changed from 2024.
+  components:
+    - name: Drivetrain
+      description: Short description of this part.
+
+- year: 2026
+  title: Current revision
+  image: /assets/images/2026.jpg
+  alt: The 2026 revision
+  description: What changed from 2025.
+  components:
+    - name: Sensors
+      description: Short description of this part.
