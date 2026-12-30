@@ -11,7 +11,7 @@
 <div class="tl-summary">
 {% include timeline-media.html image=item.image video=item.video alt=item.alt name=item.title %}
 <div>
-<h3>{{ item.year }}: {{ item.title }}</h3>
+<h3>{{ item.title }}</h3>
 {{ item.description | markdownify }}
 {% if item.components %}<button type="button" class="btn btn-primary tl-more" aria-controls="tl-{{ include.project }}-cards-{{ forloop.index }}" aria-expanded="false">Show key components</button>{% endif %}
 </div>
@@ -36,9 +36,12 @@
   var years = root.querySelectorAll('.tl-year');
   var panels = root.querySelectorAll('.tl-panel');
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia('(hover: hover)').matches;
   function syncVideos() {
     root.querySelectorAll('video').forEach(function (v) {
-      if (still || v.closest('[hidden]')) { v.pause(); } else { v.play().catch(function () {}); }
+      var card = v.closest('.tl-card');
+      var idle = card && canHover && !card.matches(':hover, :focus-within');
+      if (still || idle || v.closest('[hidden]')) { v.pause(); } else { v.play().catch(function () {}); }
     });
   }
   function toggleYear(button) {
@@ -62,6 +65,11 @@
       b.setAttribute('aria-expanded', open);
       b.textContent = open ? 'Hide key components' : 'Show key components';
       syncVideos();
+    });
+  });
+  root.querySelectorAll('.tl-card').forEach(function (card) {
+    ['mouseenter', 'mouseleave', 'focusin', 'focusout'].forEach(function (name) {
+      card.addEventListener(name, function () { setTimeout(syncVideos, 0); });
     });
   });
   panels.forEach(function (p) { p.hidden = true; });
