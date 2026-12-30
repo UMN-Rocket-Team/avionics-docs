@@ -24,12 +24,14 @@
 #   - Paths start with "/" from the top of the repo. Capitals matter.
 #   - Use image, video, both, or neither. Delete lines you don't use.
 #   - With both, the video plays and the image is its still frame.
-#   - Videos loop silently with no controls. Short H.264 .mp4 works best.
+#   - Videos loop silently with no controls. In component cards they play
+#     on hover or keyboard focus (on touch screens, while visible).
+#   Short H.264 .mp4 works best.
 #   - Square media fits the component cards best.
 # =====================================================================
 
 - year: 2025                  # Required. Label on the timeline.
-  title: First prototype      # Required. Heading for this year.
+  title: First prototype      # Required. Shown as written; add the year here if wanted.
 
   # Optional. Delete either line, or both.
   image: /assets/images/project-2025.jpg
