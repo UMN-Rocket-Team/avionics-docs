@@ -34,8 +34,7 @@
   title: UFC 3
   image: assets/images/ufc/UFC3_placeholder.png
   alt: Assembled computer stack image
-  description: >
-    8 Card revision for IREC 2025
+  description: 8 Card revision for IREC 2025
     
   components:
     - name: Primary Card v1.0
@@ -44,7 +43,7 @@
       alt: PCB
       link: /docs/projects/
 
-   - name: Power Card v1.0
+    - name: Power Card v1.0
       description: Power distribution system for UFC3
       image: assets/images/ufc/power_placeholder.png
       alt: PCB
