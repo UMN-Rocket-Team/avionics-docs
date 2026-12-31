@@ -130,5 +130,30 @@
 - year: 2027
   title: UFC 5-Card
   video: assets/videos/UFC_Web_Model.mp4
-  image: assets/images/ufc/0001.png
+  image: assets/images/ufc/ufc__thumbnail.png
   description: Enter description here.
+
+  components:
+    - name: Primary Card v2.0
+      description: Main sensor data collection card
+      image: assets/images/ufc/primary_placeholder.png
+      alt: PCB
+      link: /docs/projects/
+
+    - name: Power Card v1.0
+      description: Power distribution system for UFC3
+      image: assets/images/ufc/power_placeholder.png
+      alt: PCB
+      link: /docs/projects/
+      
+    - name: Battery Management System
+      description: Battery stack manager, charging, protection, and distribution
+      video: assets/videos/BMS_Web_Model.mp4
+      alt: PCB
+      link: /docs/projects/bms
+
+    - name: Backplane
+      description: PCIe CAN/power bus network card
+      image: assets/images/ufc/backplane_placeholder.png
+      alt: PCB
+      link: /docs/projects/
