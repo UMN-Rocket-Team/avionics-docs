@@ -30,6 +30,11 @@
 #   - Square media fits the component cards best.
 # =====================================================================
 
+- year: 2019
+  title: UFC
+  video: assets/videos/UFC_Web_Model.mp4
+  description: Enter description here.
+
 - year: 2020
   title: UFC
   video: assets/videos/UFC_Web_Model.mp4
