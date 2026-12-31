@@ -202,7 +202,32 @@
   }
 }
 
-//Timeline button config
+.tl .tl-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-width: 2px;   // matches the timeline dots
+  font-size: 0;        // hides the < > text
+
+  &::before {
+    content: "";
+    width: 0.55rem;
+    height: 0.8rem;
+    background: currentColor;
+  }
+
+  &[hidden] { display: none; }
+}
+
+.tl .tl-prev::before {
+  clip-path: polygon(100% 0, 0 50%, 100% 100%);
+}
+
+.tl .tl-next::before {
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+//Timeline card button config
 .tl .tl-summary > div {
   display: flex;
   flex-direction: column;
