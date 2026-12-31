@@ -7,7 +7,7 @@
 #   2. Replace the example values below.
 #   3. On the project's page, add this line with no indentation,
 #      using the file name without ".yml":
-#        {% include timeline.html project="flight-computer" %}
+#        {% include timeline.html project="flight-computer" per_page=4 % }
 #
 # HOW TO ADD A NEW YEAR
 #   Copy a whole block, from "- year:" down to the next "- year:", and
@@ -15,10 +15,13 @@
 #   order, and the last one opens by default.
 #
 # YAML RULES
-#   - Indent with spaces, never tabs, and keep the alignment shown here.
+#   - Indent with spaces, never tabs, and keep the alignment shown here. Alignment must match between EVERYTHING!
 #   - Put quotes around text containing a colon followed by a space,
-#     or starting with a symbol:  title: "Version 2: new frame"
+#     or starting with a symbol:  title: "Version 2: new frame" 
+#       - Otherwise, no quotation marks needed.
 #   - Lines starting with # are comments and are ignored.
+#   - Use the dividers made of equal signs between years to help make things cleaner to look at.
+#   - Careful when pasting, it tends to misalign things which will break the script if not fixed.
 #
 # IMAGES AND VIDEOS
 #   - Paths start with "/" from the top of the repo. Capitals matter.
@@ -60,7 +63,11 @@
     - name: Frame             # A card with only text is fine.
       description: No media or link on this one.
 
+# =====================================================================
+
 - year: 2026
   title: "Version 2: lighter frame"
   image: /assets/images/project-2026.jpg
   description: What changed since last year.
+
+# =====================================================================
