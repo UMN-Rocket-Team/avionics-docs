@@ -12,6 +12,8 @@ permalink: /docs/projects/ufc
 A modular flight computer stack for the aquisition and processing of data, radio telemetry to and from the ground station, and flexible support for future projects maintainted through individual PCB cards that serve specific funcitons.
 {: .fs-5 .fw-300 }
 
+---
+
 <br>
 
 **History of the project:**
@@ -20,7 +22,9 @@ A modular flight computer stack for the aquisition and processing of data, radio
 
 <br>
 
-##Purpose
+---
+
+## Purpose
 
 The Universal Flight Computer, or UFC, is an electronic system designed to acquire, process, and communicate data during rocket flights to our ground station, Wings. The UFC is an SRAD (student researched and developed) project, entirely custom-designed and built by our team, and its purpose is to use the acquired data to aid in recovery of our rockets, to quantitatively analyze the flight performance of our launches, to support future simulations, and to use in experimental projects, such as active controls and air-brakes.
 
@@ -30,6 +34,6 @@ The UFC was designed to be universal, both structurally and electronically. Stru
 
 <br>
 
-##Design Philosophy:
+## Design Philosophy:
 
 The core priorities of the UFC are to make it versatile and user-focused. The versatility mainly applies to the hardware and structure configuration, we want to be able to put the UFC in multiple configurations to best suit the needs of the team's design of other systems. In terms of firmware, versatility means that any configuration of UFC cards, as well as placement inside the rocket, should be possible. No card requires any other card to properly function, but cards can still interact with each other to enhance their functionality. The second priority is to make the UFC user-focused. It should not require developers to properly integrate the UFC for flight. It should be as easy as possible to setup, fly, and extract the data from the UFC to enable it to be flown as often as possible and in unideal conditions.
