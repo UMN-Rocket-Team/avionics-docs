@@ -13,7 +13,7 @@
 {% for item in entries %}
 <div class="tl-panel" id="tl-{{ include.project }}-{{ forloop.index }}">
 <div class="tl-summary">
-{% include timeline-media.html image=item.image video=item.video alt=item.alt name=item.title %}
+{% include timeline-media.html image=item.image video=item.video alt=item.alt name=item.title eager=forloop.last %}
 <div>
 <h3>{{ item.title }}</h3>
 {{ item.description | markdownify }}
